@@ -214,6 +214,10 @@ $ npx --quiet trm-api 2010-09-23
 1803.71
 ```
 
+## Related
+
+[Colfirma](https://colfirma.com): look up any Colombian company by name or NIT.
+
 ## Contributing
 
 Contributions, issues and feature requests are welcome!
